@@ -1,0 +1,5 @@
+# Tools for development (formatting, linting, testing)
+-r requirements.txt
+ruff
+pytest
+nbstripout

@@ -1,0 +1,4 @@
+# Packages your code uses
+numpy
+matplotlib
+ipykernel
